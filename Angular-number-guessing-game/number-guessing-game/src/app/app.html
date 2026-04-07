@@ -1,0 +1,12 @@
+<h1>Number Guessing Game</h1>
+
+<button (click)="iniciar()">Start</button>
+
+<br><br>
+
+<input type="number" [(ngModel)]="numero" placeholder="Type a number">
+<button (click)="chutar()">Guess</button>
+
+<p>{{ resposta }}</p>
+<p>Attempts: {{ tentativas }}</p>
+<p *ngIf="recorde !== null">Best Score: {{ recorde }}</p>
